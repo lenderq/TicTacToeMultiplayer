@@ -1,6 +1,9 @@
 # Multiplayer Tic-Tac-Toe (Unity Relay)
 
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bc45cdd7-a940-4561-b01f-a644a9f80342" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a1bd6b5d-cf0e-4f83-8fc3-ab52b684d08a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f03c6864-ad3f-4e95-9985-3772fba85895" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5c1a0e1f-382d-453a-81d5-9a42444e4f8e" />
 
 ## Описание проекта
 
