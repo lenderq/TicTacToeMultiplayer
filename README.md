@@ -6,7 +6,7 @@
 
 **Multiplayer Tic-Tac-Toe** — это сетевая реализация классической игры "Крестики-нолики", построенная на базе **Unity Netcode for GameObjects (NGO)**. Проект демонстрирует работу с сервер-авторитарной логикой, синхронизацию переменных (`NetworkVariable`) и подключение игроков через интернет с использованием **Unity Relay** (без необходимости проброса портов/IP).
 
-📥 **Скачать релиз**: [Releases](https://github.com/lenderq/TicTacToeMultiplayer/releases/tag/1.0)
+**Скачать релиз**: [Releases](https://github.com/lenderq/TicTacToeMultiplayer/releases/tag/1.0)
 
 ## Ключевые возможности
 
